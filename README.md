@@ -35,9 +35,11 @@ This project recreates the look and feel of Spotify’s web interface, including
 - **Font Awesome** (icons)
 - **Google Fonts**
 
----
+
 
 ## 📁 Project Structure
+
+---
 
 Spotify-Clone/
 │
