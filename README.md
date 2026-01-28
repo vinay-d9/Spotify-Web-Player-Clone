@@ -39,26 +39,23 @@ This project recreates the look and feel of Spotify’s web interface, including
 
 ## 📁 Project Structure
 
----
-
+```text
 Spotify-Clone/
 │
 ├── src/
-│ ├── main.html
-│ └── main.css
+│   ├── main.html
+│   └── main.css
 │
 ├── assets/
-│ ├── images/
-│ └── icons/
+│   ├── images/
+│   └── icons/
 │
 ├── screenshots/
-│ ├── home.png
-│ └── featured.png
+│   ├── home.png
+│   └── featured.png
 │
 └── README.md
-
-
----
+```
 
 ## 📸 Screenshots
 
